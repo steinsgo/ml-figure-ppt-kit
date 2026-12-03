@@ -1,0 +1,9 @@
+# Third-party files are stored byte for byte (no line-ending conversion), so they stay
+# identical to the upstream files listed in THIRD_PARTY_NOTICES.md.
+figure-sources/** -text
+LICENSES/** -text
+*.pptx binary
+*.pdf binary
+*.png binary
+# This repository's own text files
+*.md text eol=lf

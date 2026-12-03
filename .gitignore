@@ -1,0 +1,10 @@
+# Office and LibreOffice lock files (they contain the name of whoever has the file open)
+~$*
+.~lock.*#
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+# drafts and working copies
+*.tmp
+*.bak
